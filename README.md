@@ -5,15 +5,15 @@
     </td>
     <td valign="top">
       <h1>Hi 👋, I'm John</h1>
-      <h3>Full-Stack Software Engineer · Automation & System Architecture</h3>
+      <h3>Software Engineer · Logistics & Business Systems</h3>
       <p>
-        I'm a software engineer from Vietnam who enjoys building complete systems — from frontend experiences and backend architecture to deployment, monitoring and automation.
+        I'm a software engineer from Vietnam with six years of hands-on experience in freight forwarding, ocean freight and import-export operations before moving into software.
       </p>
       <p>
-        I focus on practical, maintainable software, simplifying complex workflows and keeping systems reliable in production.
+        Today I build the systems that logistics and trading businesses run on — from understanding the operation to designing, shipping and running the software in production.
       </p>
       <p>
-        <strong><em>I build, automate, deploy and maintain software systems — end to end.</em></strong>
+        <strong><em>I understand how logistics operations work — and I build the software that runs them.</em></strong>
       </p>
     </td>
   </tr>
@@ -21,39 +21,34 @@
 
 ---
 
-## 🧠 Engineering Philosophy
+## 🌍 From Logistics to Software
 
+Before writing software, I spent six years on the operations side of freight forwarding:
+
+- **Customs** — preparing and filing customs declarations.
+- **Compliance** — registering goods for quality inspection and handling regulatory procedures.
+- **Documentation** — import-export documents and shipment paperwork.
+- **Trade terms** — working knowledge of Incoterms and delivery conditions.
+- **Coordination** — working between shippers, carriers, customs and consignees across the logistics chain.
+
+That background lets me talk with operations teams in their own language and turn real workflows into software that fits how they actually work.
+
+## 🚀 What I'm Building
+
+- **ERP for bonded-warehouse trading** — covers a cross-border flow where goods are exported into a bonded warehouse and sold on to local clients: inbound receiving, barcode scanning for stock in/out, inventory checks, sales orders and email notifications for managers.
+- **Logistics management system for a freight forwarder** — customs declarations, debit notes, container and truck fleet management, and receivables/payables tracking.
+
+On both, I work across the full cycle: gathering requirements with the business, designing the system, building frontend and backend, integrating third-party services, deploying and operating it in production.
+
+## 🧠 How I Work
+
+- **Start from the operation** — understand the real workflow before designing the system.
 - **Keep it simple** — choose the simplest architecture that fits the problem, and evolve it as the product scales.
 - **Design for maintainability** — Clean Architecture, dependency injection, repository pattern and clear separation of concerns.
-- **Automate repetitive work** — turn complex, multi-step workflows into reliable automated processes.
-- **Own the full lifecycle** — from design and implementation to testing, deployment and monitoring.
-- **Build for production** — reliability, observability and operational simplicity matter.
+- **Automate repetitive work** — turn manual, multi-step processes into reliable automated workflows.
+- **AI-assisted, human-accountable** — I use Claude Code as my main tool, alongside ChatGPT / Codex, to move faster; architecture, review and production quality stay my responsibility.
 
-## ⚙️ What I Build
-
-- **Automation systems** — bots, automated workflows, task orchestration and scheduled jobs.
-- **Backend applications** — modular APIs, background workers, queues and business logic.
-- **Full-stack web applications** — React interfaces integrated with production backend services.
-- **Infrastructure & observability** — containerized services, CI/CD, monitoring and production operations.
-
-## ☁️ Cloud & Infrastructure
-
-I work with both cloud and self-hosted infrastructure to support application development, deployment and operations.
-
-- **Google Cloud Platform** — deploy and manage production applications for international clients.
-- **On-premises** — Proxmox-based virtualization, dedicated database servers, and development/testing environments.
-- **CI/CD** — GitHub Actions with self-hosted runners.
-- **Containerization** — Docker, Nginx and Traefik for deployment and service routing.
-- **Monitoring** — Prometheus, Grafana and Dozzle for observability and troubleshooting.
-
-## 🤖 AI-Assisted Engineering
-
-AI is part of my development workflow, not a replacement for engineering judgment.
-
-I use **Claude Code** as my main tool, alongside **ChatGPT / Codex**, to accelerate implementation, refactoring, debugging and code review.
-I combine AI-assisted development with clear architecture, automated testing and human accountability for everything that goes to production.
-
-## 💻 Tech Stack
+## 💻 Tech Stack & Infrastructure
 
 | | |
 |---|---|
@@ -65,6 +60,10 @@ I combine AI-assisted development with clear architecture, automated testing and
 | **AI Development** | ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white) ![ChatGPT / Codex](https://img.shields.io/badge/ChatGPT%20%2F%20Codex-10A37F?style=flat-square) |
 
 <sub>Also worked with: .NET</sub>
+
+- **Cloud** — production applications on Google Cloud Platform for international clients.
+- **On-premises** — Proxmox virtualization, dedicated database servers, development/testing environments and self-hosted GitHub Actions runners.
+- **Operations** — Docker, Nginx and Traefik for deployment; Prometheus, Grafana and Dozzle for monitoring and troubleshooting.
 
 ## 📊 GitHub Stats
 
